@@ -2,13 +2,13 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "anycubic-card";
-  version = "0.5.0";
+  version = "0.5.1";
 
   src = fetchFromGitHub {
     owner = "ljschmitt";
     repo = "hass-anycubic_card";
     rev = "v${version}";
-    sha256 = "sha256-mG/DT2GlaL4DWBDGNcyp775thDsKE31VgNhEUC/oS0Q=";
+    sha256 = "sha256-poXQOIucHP4bLAAbc+x4Z6Ato9SmLI+KkP2JaFOuteI=";
   };
 
   installPhase = ''
