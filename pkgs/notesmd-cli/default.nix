@@ -2,13 +2,13 @@
 
 pkgs.buildGoModule rec {
   name = "notesmd-cli-${version}";
-  version = "0.3.8"; # replace with the package version
+  version = "0.3.9"; # replace with the package version
 
   src = pkgs.fetchFromGitHub {
     owner = "Yakitrak"; # replace with the GitHub username
     repo = "notesmd-cli"; # replace with the package repository name
     rev = "v${version}"; # replace with the package version tag
-    sha256 = "sha256-JSXuVCiRLZJMeb1/65s+QvO9RC5XV8JKIyBLteYBJnE="; # replace with the source code checksum
+    sha256 = "sha256-0FSVKorwPz4F3dCnbFxQZWQVe0yvdclfY3Xg7a/Tvug="; # replace with the source code checksum
   };
 
   # The repository vendors its Go dependencies (vendor/ directory),

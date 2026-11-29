@@ -2,16 +2,16 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "mirador";
-  version = "1.22.2";
+  version = "1.22.4";
 
   src = fetchFromGitHub {
     owner = "jchultarsky";
     repo = "mirador";
     rev = "v${version}";
-    sha256 = "sha256-YWdxv1gK/Q7hIr0uxT/cxGTB+gK3AuhoiWCy0HOA1OE=";
+    sha256 = "sha256-5rkmHeTp7tBSuh4qL7afr5ZmjupZeRa5jVBWD3O+F4k=";
   };
 
-  cargoHash = "sha256-+AO0/S5kinMBe++wyX3BTcHVuYxg2zw3sN3lc3dYbCs=";
+  cargoHash = "sha256-ePrmOwEWvaZlF8hdO0zon6lLOITnKDTtrtnfSCaTES8=";
 
   # The timezone widget's tests resolve real IANA zone names, which needs
   # tzdata present and TZDIR pointed at it inside the build sandbox.
