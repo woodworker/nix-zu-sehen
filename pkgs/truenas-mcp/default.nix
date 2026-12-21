@@ -19,16 +19,20 @@ let
 in
 (pkgs.buildGo127Module.override { go = go_1_27; }) rec {
   name = "truenas-mcp-${version}";
-  version = "1.0.1";
+  version = "1.0.2";
 
   src = pkgs.fetchFromGitHub {
     owner = "truenas";
     repo = "truenas-mcp";
     rev = "v${version}";
-    sha256 = "sha256-GgZ8I4kRxJNrctqSg/PxAaksgdekQPL3bD4+eK2wCIU=";
+    sha256 = "sha256-nHCjgoIcY2BanTnJUZ3jPF0dZmEJw79M9ihQDLvCcVQ=";
   };
 
-  vendorHash = "sha256-RCcyGLepRB1YMTb6hvAyskYTzHrKlwqjRdnRLfdydls=";
+  vendorHash = "sha256-MT2ExeKXklD1A0OsPoH3e9we3A8OY7i9UzB0wDhCBIE=";
+
+  # Upstream test compares against a fixed date while computing from time.Now(),
+  # so it fails on every day after 2026-12-06.
+  checkFlags = [ "-skip=^TestQueryScrubSchedulesNextScrubEstimate$" ];
 
   meta = {
     description = "A Model Context Protocol (MCP) server for TrueNAS that lets AI models interact with the TrueNAS API";
