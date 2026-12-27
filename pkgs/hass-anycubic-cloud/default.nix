@@ -3,13 +3,13 @@
 buildHomeAssistantComponent rec {
   owner = "ljschmitt";
   domain = "anycubic_ha_integration";
-  version = "0.5.1";
+  version = "0.5.6";
 
   src = fetchFromGitHub {
     owner = "ljschmitt";
     repo = "hass-anycubic_cloud_v3";
     rev = "v${version}";
-    sha256 = "sha256-i8PAY4F7Utfn/H4kzi/zqqfXNVe45A5DqwFwnbrkR/k=";
+    sha256 = "sha256-t5NLVK/WScKaVrPtu8jko5bJK6gCe0KiKA9Va8YNUIA=";
   };
 
   dependencies = with home-assistant.python3Packages; [
